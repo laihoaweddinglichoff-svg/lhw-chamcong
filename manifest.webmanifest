@@ -1,7 +1,7 @@
 {
   "id": "./",
-  "name": "Chấm công – Lai Hoa Wedding",
-  "short_name": "Chấm công LH",
+  "name": "Laihoawedding",
+  "short_name": "Laihoawedding",
   "start_url": "./?app=1",
   "scope": "./",
   "display": "standalone",
